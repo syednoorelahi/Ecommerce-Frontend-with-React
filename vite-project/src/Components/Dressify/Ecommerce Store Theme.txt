@@ -1,0 +1,14 @@
+🖼️ Example UI Use:
+Element	Color Used
+Header/Navbar	Accent (#2C3E50)
+Logo Text/Button	Primary (#C28CAE)
+Page Background	Secondary (#FAF9F6)
+Section Headings	Accent (#2C3E50)
+Product Card BG	Secondary (#FAF9F6)
+Add to Cart Button	Primary
+Badge/Highlight	Highlight (#B7E4C7)
+Paragraph Text / Body	#333333
+Navbar Links/Text	#FFFFFF (White)
+
+
+useState((12000).toLocaleString())
